@@ -1,0 +1,30 @@
+/*
+ * 小猫主题区
+ * 想换配色时只改下面的十六进制色值即可。
+ * 中文、数字和功能逻辑都不在这个文件里。
+ */
+:root {
+  color-scheme: light;
+  font-family: "Avenir Next", Avenir, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #5c7480;
+  background: #f7f1df;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --ink: #5c7480;
+  --ink-soft: #7895a1;
+  --muted: #858895;
+  --paper: #fffaf2;
+  --paper-2: #fff6e3;
+  --paper-3: #f7f1df;
+  --vanilla: #d7ebef;
+  --pink: #f2cfdb;
+  --pink-deep: #cd8aa3;
+  --sage: #c5e3e8;
+  --sage-deep: #739da8;
+  --line: rgba(120, 149, 161, 0.25);
+  --line-strong: rgba(92, 116, 128, 0.56);
+  --success: #5f8e89;
+  --danger: #b9667b;
+  --shadow: 0 28px 80px rgba(92, 116, 128, 0.16);
+}
+
