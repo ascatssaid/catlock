@@ -6,25 +6,25 @@
 :root {
   color-scheme: light;
   font-family: "Avenir Next", Avenir, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-  color: #5c7480;
-  background: #f7f1df;
+  color: #7298b1;
+  background: #f6f2e4;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
-  --ink: #5c7480;
-  --ink-soft: #7895a1;
-  --muted: #858895;
-  --paper: #fffaf2;
-  --paper-2: #fff6e3;
-  --paper-3: #f7f1df;
-  --vanilla: #d7ebef;
-  --pink: #f2cfdb;
-  --pink-deep: #cd8aa3;
+  --ink: #7298b1;
+  --ink-soft: #8ab5c6;
+  --muted: #97a5b1;
+  --paper: #fffaf0;
+  --paper-2: #fff7dd;
+  --paper-3: #f6f2e4;
+  --vanilla: #ceecf9;
+  --pink: #fedde4;
+  --pink-deep: #f0a1b0;
   --sage: #c5e3e8;
-  --sage-deep: #739da8;
+  --sage-deep: #92cdd7;
   --line: rgba(120, 149, 161, 0.25);
   --line-strong: rgba(92, 116, 128, 0.56);
-  --success: #5f8e89;
-  --danger: #b9667b;
+  --success: #a9d7d3;
+  --danger: #e7828a;
   --shadow: 0 28px 80px rgba(92, 116, 128, 0.16);
 }
 
