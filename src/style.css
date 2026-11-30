@@ -22,8 +22,8 @@ body {
   margin: 0;
   overflow-x: hidden;
   background:
-    radial-gradient(circle at 1px 1px, rgba(120, 149, 161, 0.13) 1px, transparent 1.2px) 0 0 / 22px 22px,
-    linear-gradient(90deg, rgba(255, 250, 240, 0.42), rgba(215, 235, 239, 0.18)),
+    radial-gradient(circle at 1px 1px, rgba(145, 183, 207, 0.13) 1px, transparent 1.2px) 0 0 / 22px 22px,
+    linear-gradient(90deg, rgba(255, 251, 242, 0.42), rgba(206, 236, 249, 0.18)),
     var(--paper-3);
 }
 
@@ -40,12 +40,12 @@ body::before {
   height: 330px;
   top: -145px;
   left: -120px;
-  border: 1px solid rgba(120, 149, 161, 0.14);
+  border: 1px solid rgba(145, 183, 207, 0.14);
   border-radius: 50%;
   box-shadow:
-    0 0 0 18px rgba(242, 207, 219, 0.16),
-    0 0 0 19px rgba(120, 149, 161, 0.1),
-    0 0 0 40px rgba(255, 248, 232, 0.2);
+    0 0 0 18px rgba(255, 216, 212, 0.16),
+    0 0 0 19px rgba(145, 183, 207, 0.1),
+    0 0 0 40px rgba(255, 238, 223, 0.2);
 }
 
 body::after {
@@ -78,7 +78,7 @@ input:focus-visible,
 textarea:focus-visible,
 summary:focus-visible,
 .drop-zone:focus-visible {
-  outline: 3px solid rgba(115, 157, 168, 0.36);
+  outline: 3px solid rgba(146, 205, 215, 0.36);
   outline-offset: 3px;
 }
 
@@ -118,7 +118,7 @@ summary:focus-visible,
   bottom: -4px;
   left: 0;
   height: 3px;
-  border-top: 1px dashed rgba(120, 149, 161, 0.38);
+  border-top: 1px dashed rgba(145, 183, 207, 0.38);
 }
 
 .brand {
@@ -174,9 +174,9 @@ summary:focus-visible,
 
 .local-badge {
   padding: 7px 11px;
-  border: 1px solid rgba(115, 157, 168, 0.36);
+  border: 1px solid rgba(146, 205, 215, 0.36);
   border-radius: 999px;
-  background: rgba(255, 250, 240, 0.64);
+  background: rgba(255, 251, 242, 0.64);
 }
 
 .local-badge i,
@@ -231,7 +231,7 @@ h1 {
   font-weight: 520;
   line-height: 1.12;
   letter-spacing: -0.045em;
-  text-shadow: 1px 1px 0 rgba(255, 250, 240, 0.8);
+  text-shadow: 1px 1px 0 rgba(255, 251, 242, 0.8);
 }
 
 .intro > div:first-child > p:last-child {
@@ -248,13 +248,13 @@ h1 {
   place-items: center;
   width: 148px;
   height: 148px;
-  border: 2px solid rgba(92, 116, 128, 0.73);
+  border: 2px solid rgba(151, 165, 177, 0.73);
   border-radius: 50%;
-  color: rgba(92, 116, 128, 0.79);
-  background: rgba(215, 235, 239, 0.52);
+  color: rgba(151, 165, 177, 0.79);
+  background: rgba(206, 236, 249, 0.52);
   text-align: center;
   transform: rotate(5deg);
-  box-shadow: inset 0 0 0 7px rgba(255, 250, 240, 0.56);
+  box-shadow: inset 0 0 0 7px rgba(255, 251, 242, 0.56);
 }
 
 .intro-mark::before,
@@ -266,12 +266,12 @@ h1 {
 }
 
 .intro-mark::before {
-  border: 1px solid rgba(92, 116, 128, 0.43);
+  border: 1px solid rgba(151, 165, 177, 0.43);
 }
 
 .intro-mark::after {
   inset: 16px;
-  border: 1px dashed rgba(92, 116, 128, 0.48);
+  border: 1px dashed rgba(151, 165, 177, 0.48);
 }
 
 .intro-mark span,
@@ -317,8 +317,8 @@ h1 {
   left: 50%;
   width: min(82%, 620px);
   padding: 5px 12px;
-  border: 1px solid rgba(92, 116, 128, 0.48);
-  color: rgba(92, 116, 128, 0.7);
+  border: 1px solid rgba(151, 165, 177, 0.48);
+  color: rgba(151, 165, 177, 0.7);
   background: var(--vanilla);
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 8px;
@@ -349,10 +349,10 @@ h1 {
   pointer-events: none;
   opacity: 0.34;
   background-image:
-    url("data:image/svg+xml,%3Csvg viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%237895a1' stroke-width='1.2' stroke-linecap='round'%3E%3Cpath d='M4 29C4 13 13 4 29 4M4 18c8 0 14-6 14-14M4 38c0-8 6-14 14-14M24 4c0 8 6 14 14 14'/%3E%3Ccircle cx='10' cy='10' r='2.5'/%3E%3C/g%3E%3C/svg%3E"),
-    url("data:image/svg+xml,%3Csvg viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%237895a1' stroke-width='1.2' stroke-linecap='round'%3E%3Cpath d='M4 29C4 13 13 4 29 4M4 18c8 0 14-6 14-14M4 38c0-8 6-14 14-14M24 4c0 8 6 14 14 14'/%3E%3Ccircle cx='10' cy='10' r='2.5'/%3E%3C/g%3E%3C/svg%3E"),
-    url("data:image/svg+xml,%3Csvg viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%237895a1' stroke-width='1.2' stroke-linecap='round'%3E%3Cpath d='M4 29C4 13 13 4 29 4M4 18c8 0 14-6 14-14M4 38c0-8 6-14 14-14M24 4c0 8 6 14 14 14'/%3E%3Ccircle cx='10' cy='10' r='2.5'/%3E%3C/g%3E%3C/svg%3E"),
-    url("data:image/svg+xml,%3Csvg viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%237895a1' stroke-width='1.2' stroke-linecap='round'%3E%3Cpath d='M4 29C4 13 13 4 29 4M4 18c8 0 14-6 14-14M4 38c0-8 6-14 14-14M24 4c0 8 6 14 14 14'/%3E%3Ccircle cx='10' cy='10' r='2.5'/%3E%3C/g%3E%3C/svg%3E");
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%2391b7cf' stroke-width='1.2' stroke-linecap='round'%3E%3Cpath d='M4 29C4 13 13 4 29 4M4 18c8 0 14-6 14-14M4 38c0-8 6-14 14-14M24 4c0 8 6 14 14 14'/%3E%3Ccircle cx='10' cy='10' r='2.5'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%2391b7cf' stroke-width='1.2' stroke-linecap='round'%3E%3Cpath d='M4 29C4 13 13 4 29 4M4 18c8 0 14-6 14-14M4 38c0-8 6-14 14-14M24 4c0 8 6 14 14 14'/%3E%3Ccircle cx='10' cy='10' r='2.5'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%2391b7cf' stroke-width='1.2' stroke-linecap='round'%3E%3Cpath d='M4 29C4 13 13 4 29 4M4 18c8 0 14-6 14-14M4 38c0-8 6-14 14-14M24 4c0 8 6 14 14 14'/%3E%3Ccircle cx='10' cy='10' r='2.5'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%2391b7cf' stroke-width='1.2' stroke-linecap='round'%3E%3Cpath d='M4 29C4 13 13 4 29 4M4 18c8 0 14-6 14-14M4 38c0-8 6-14 14-14M24 4c0 8 6 14 14 14'/%3E%3Ccircle cx='10' cy='10' r='2.5'/%3E%3C/g%3E%3C/svg%3E");
   background-position: left top, right top, left bottom, right bottom;
   background-size: 54px 54px;
   background-repeat: no-repeat;
@@ -369,9 +369,9 @@ h1 {
   display: grid;
   grid-template-columns: 1fr 1fr;
   padding: 9px 9px 0;
-  border-bottom: 1px dashed rgba(92, 116, 128, 0.46);
+  border-bottom: 1px dashed rgba(151, 165, 177, 0.46);
   background:
-    radial-gradient(circle at 1px 1px, rgba(120, 149, 161, 0.13) 1px, transparent 1.1px) 0 0 / 13px 13px,
+    radial-gradient(circle at 1px 1px, rgba(145, 183, 207, 0.13) 1px, transparent 1.1px) 0 0 / 13px 13px,
     var(--paper-2);
 }
 
@@ -382,7 +382,7 @@ h1 {
   border: 1px solid transparent;
   border-bottom: 0;
   border-radius: 9px 9px 0 0;
-  color: rgba(92, 116, 128, 0.57);
+  color: rgba(151, 165, 177, 0.57);
   background: transparent;
   cursor: pointer;
   font-family: Georgia, "Songti SC", serif;
@@ -414,8 +414,8 @@ h1 {
 .letter-form {
   padding: clamp(28px, 6vw, 54px);
   background:
-    linear-gradient(rgba(255, 250, 240, 0.94), rgba(255, 250, 240, 0.97)),
-    repeating-linear-gradient(0deg, transparent 0 31px, rgba(120, 149, 161, 0.07) 31px 32px);
+    linear-gradient(rgba(255, 251, 242, 0.94), rgba(255, 251, 242, 0.97)),
+    repeating-linear-gradient(0deg, transparent 0 31px, rgba(145, 183, 207, 0.07) 31px 32px);
 }
 
 .form-intro {
@@ -477,7 +477,7 @@ h1 {
 
 .field small,
 .optional-details small {
-  color: #96939c;
+  color: #97a5b1;
   font-size: 11px;
   font-weight: 600;
 }
@@ -485,11 +485,11 @@ h1 {
 input,
 textarea {
   width: 100%;
-  border: 1px solid rgba(92, 116, 128, 0.48);
+  border: 1px solid rgba(151, 165, 177, 0.48);
   border-radius: 8px 5px 9px 6px;
   outline: none;
   color: var(--ink);
-  background: rgba(255, 248, 232, 0.8);
+  background: rgba(255, 238, 223, 0.8);
   box-shadow: inset 0 1px 0 rgba(255,255,255,0.78);
   transition: border-color 160ms ease, box-shadow 160ms ease, background 160ms ease;
 }
@@ -502,17 +502,17 @@ textarea {
   resize: vertical;
   line-height: 1.75;
   background:
-    repeating-linear-gradient(0deg, transparent 0 31px, rgba(120, 149, 161, 0.09) 31px 32px),
-    rgba(255, 248, 232, 0.83);
+    repeating-linear-gradient(0deg, transparent 0 31px, rgba(145, 183, 207, 0.09) 31px 32px),
+    rgba(255, 238, 223, 0.83);
 }
 
 input::placeholder,
-textarea::placeholder { color: #a2a0a7; }
+textarea::placeholder { color: #97a5b1; }
 
 input:focus,
 textarea:focus {
   border-color: var(--sage-deep);
-  background-color: #fffdf7;
+  background-color: #fffbf2;
   box-shadow: 0 0 0 4px rgba(197, 227, 232, 0.24);
 }
 
@@ -520,7 +520,7 @@ textarea:focus {
 .paste-details,
 .file-details {
   margin-bottom: 21px;
-  border-block: 1px dashed rgba(120, 149, 161, 0.34);
+  border-block: 1px dashed rgba(145, 183, 207, 0.34);
 }
 
 .optional-details summary,
@@ -579,16 +579,16 @@ textarea:focus {
 .quick-times button {
   min-height: 35px;
   padding: 7px 13px;
-  border: 1px solid rgba(92, 116, 128, 0.34);
+  border: 1px solid rgba(151, 165, 177, 0.34);
   border-radius: 999px;
   color: var(--ink-soft);
-  background: rgba(215, 235, 239, 0.42);
+  background: rgba(206, 236, 249, 0.42);
   cursor: pointer;
   font-size: 12px;
   font-weight: 730;
 }
 
-.quick-times button:nth-child(2) { background: rgba(242, 207, 219, 0.42); }
+.quick-times button:nth-child(2) { background: rgba(255, 216, 212, 0.42); }
 .quick-times button:nth-child(3) { background: rgba(197, 227, 232, 0.36); }
 
 .quick-times button:hover {
@@ -639,7 +639,7 @@ textarea:focus {
 .button.quiet {
   border-color: var(--line-strong);
   color: var(--ink);
-  background: rgba(255, 250, 240, 0.68);
+  background: rgba(255, 251, 242, 0.68);
 }
 
 .button.quiet:hover { background: var(--vanilla); }
@@ -665,7 +665,7 @@ textarea:focus {
   border: 1px solid var(--line-strong);
   border-radius: 11px 7px 12px 8px;
   background:
-    radial-gradient(circle at 1px 1px, rgba(120, 149, 161, 0.12) 1px, transparent 1.2px) 0 0 / 14px 14px,
+    radial-gradient(circle at 1px 1px, rgba(145, 183, 207, 0.12) 1px, transparent 1.2px) 0 0 / 14px 14px,
     var(--paper-2);
 }
 
@@ -686,10 +686,10 @@ textarea:focus {
   place-items: center;
   width: 66px;
   height: 66px;
-  border: 2px solid rgba(95, 142, 137, 0.76);
+  border: 2px solid rgba(169, 215, 211, 0.76);
   border-radius: 50%;
-  color: rgba(95, 142, 137, 0.9);
-  background: rgba(255, 250, 240, 0.56);
+  color: rgba(169, 215, 211, 0.9);
+  background: rgba(255, 251, 242, 0.56);
   font-family: Georgia, serif;
   font-size: 9px;
   font-weight: 850;
@@ -732,8 +732,8 @@ textarea:focus {
   padding: 11px 12px;
   border: 1px dashed var(--line);
   border-radius: 5px;
-  color: #788590;
-  background: rgba(255, 250, 240, 0.76);
+  color: #97a5b1;
+  background: rgba(255, 251, 242, 0.76);
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 10px;
   line-height: 1.55;
@@ -748,8 +748,8 @@ textarea:focus {
   border-radius: 12px 7px 13px 8px;
   color: var(--ink-soft);
   background:
-    linear-gradient(rgba(255, 244, 214, 0.86), rgba(255, 244, 214, 0.86)),
-    repeating-linear-gradient(135deg, transparent 0 12px, rgba(242, 207, 219, 0.22) 12px 14px);
+    linear-gradient(rgba(255, 238, 223, 0.86), rgba(255, 238, 223, 0.86)),
+    repeating-linear-gradient(135deg, transparent 0 12px, rgba(255, 216, 212, 0.22) 12px 14px);
   cursor: pointer;
   text-align: center;
   transition: border-color 160ms ease, background 160ms ease, transform 160ms ease;
@@ -833,7 +833,7 @@ textarea:focus {
 
 .countdown > div {
   padding: 13px 5px;
-  border: 1px solid rgba(92, 116, 128, 0.24);
+  border: 1px solid rgba(151, 165, 177, 0.24);
   border-top: 3px solid var(--sage-deep);
   border-radius: 4px;
   color: var(--ink);
@@ -843,7 +843,7 @@ textarea:focus {
 
 .countdown > div:nth-child(even) {
   border-top-color: var(--pink-deep);
-  background: rgba(242, 207, 219, 0.22);
+  background: rgba(255, 216, 212, 0.22);
 }
 
 .countdown b {
@@ -872,14 +872,14 @@ textarea:focus {
 
 .meta-grid > div {
   padding: 11px;
-  border: 1px solid rgba(92, 116, 128, 0.14);
-  background: rgba(255, 250, 240, 0.74);
+  border: 1px solid rgba(151, 165, 177, 0.14);
+  background: rgba(255, 251, 242, 0.74);
 }
 
 .meta-grid span {
   display: block;
   margin-bottom: 4px;
-  color: #8b8e98;
+  color: #97a5b1;
   font-size: 10px;
 }
 
@@ -899,8 +899,8 @@ textarea:focus {
   border-radius: 2px 8px 3px 7px;
   color: var(--ink-soft);
   background:
-    linear-gradient(rgba(255, 250, 240, 0.92), rgba(255, 250, 240, 0.96)),
-    repeating-linear-gradient(0deg, transparent 0 31px, rgba(120, 149, 161, 0.1) 31px 32px);
+    linear-gradient(rgba(255, 251, 242, 0.92), rgba(255, 251, 242, 0.96)),
+    repeating-linear-gradient(0deg, transparent 0 31px, rgba(145, 183, 207, 0.1) 31px 32px);
   box-shadow: 7px 7px 0 var(--vanilla), 8px 8px 0 var(--sage-deep);
 }
 
@@ -971,7 +971,7 @@ textarea:focus {
   font-weight: 720;
   text-decoration: underline;
   text-decoration-style: wavy;
-  text-decoration-color: rgba(205, 138, 163, 0.72);
+  text-decoration-color: rgba(245, 169, 169, 0.72);
   text-underline-offset: 4px;
 }
 
