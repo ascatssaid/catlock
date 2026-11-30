@@ -43,3 +43,6 @@ pnpm build
 ## 技术说明
 
 Catlock 使用 Vite、TypeScript、`tlock-js` 与 drand quicknet。GitHub Pages 只托管静态网页；信件正文不会被发送到 GitHub。
+
+## 致谢
+本项目的开发和设计由ChatGPT-Sol5.6协助完成
