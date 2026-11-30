@@ -406,7 +406,7 @@ h1 {
 .mode-tab[aria-selected="true"]::after {
   content: "✦";
   margin-left: 9px;
-  color: var(--pink-deep);
+  color: var(--ink);
   font-size: 11px;
 }
 
@@ -473,7 +473,7 @@ h1 {
 .field-label::before {
   content: "◇";
   margin-right: 7px;
-  color: var(--pink-deep);
+  color: var(--ink);
   font-size: 10px;
 }
 
@@ -538,7 +538,7 @@ textarea:focus {
 .optional-details summary::marker,
 .paste-details summary::marker,
 .file-details summary::marker {
-  color: var(--pink-deep);
+  color: var(--ink-soft);
 }
 
 .optional-details[open] summary,
@@ -602,13 +602,20 @@ textarea:focus {
 }
 
 .quick-times button[aria-pressed="true"] {
-  border-color: var(--sage-deep);
+  transform: translateY(-2px);
+}
+
+.quick-times button:nth-child(1):hover,
+.quick-times button:nth-child(1)[aria-pressed="true"] {
+  border-color: var(--ink-soft);
   color: var(--ink);
-  background: var(--sage);
+}
+
+.quick-times button:nth-child(1)[aria-pressed="true"] {
+  background: var(--vanilla);
   box-shadow:
     inset 0 0 0 2px var(--paper),
-    0 3px 0 var(--pink-shadow);
-  transform: translateY(-2px);
+    0 3px 0 var(--blue-button-shadow);
 }
 
 .quick-times button:nth-child(2):hover,
@@ -621,7 +628,20 @@ textarea:focus {
   background: var(--pink);
   box-shadow:
     inset 0 0 0 2px var(--paper),
-    0 3px 0 var(--pink-shadow);
+    0 3px 0 var(--pink-button-shadow);
+}
+
+.quick-times button:nth-child(3):hover,
+.quick-times button:nth-child(3)[aria-pressed="true"] {
+  border-color: var(--sage-deep);
+  color: var(--sage-deep);
+}
+
+.quick-times button:nth-child(3)[aria-pressed="true"] {
+  background: var(--sage);
+  box-shadow:
+    inset 0 0 0 2px var(--paper),
+    0 3px 0 var(--sage-button-shadow);
 }
 
 .quick-times button[aria-pressed="true"]:hover {
