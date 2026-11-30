@@ -34,6 +34,12 @@ pnpm build
 | `public/fonts/` | 字体等静态资源 |
 | `.github/workflows/deploy.yml` | GitHub Pages 自动发布 |
 
+## 许可证
+
+- Catlock 源代码采用 [MIT License](./LICENSE)。
+- `MrBedfort-Regular.ttf` 采用 [SIL Open Font License 1.1](./src/assets/OFL.txt)。
+- 第三方依赖继续遵循各自的许可证。
+
 ## 技术说明
 
 Catlock 使用 Vite、TypeScript、`tlock-js` 与 drand quicknet。GitHub Pages 只托管静态网页；信件正文不会被发送到 GitHub。
