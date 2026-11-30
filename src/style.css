@@ -136,7 +136,7 @@ summary:focus-visible,
   border: 1.5px solid var(--ink);
   border-radius: 50%;
   background: var(--pink);
-  box-shadow: 3px 3px 0 var(--pink), 4px 4px 0 var(--pink-deep);
+  box-shadow: 3px 3px 0 var(--pink), 4px 4px 0 var(--pink-shadow);
   transform: rotate(-4deg);
 }
 
@@ -233,6 +233,8 @@ h1 {
   letter-spacing: -0.045em;
   text-shadow: 1px 1px 0 rgba(255, 251, 242, 0.8);
 }
+
+#hero-title > span { display: inline; }
 
 .intro > div:first-child > p:last-child {
   margin: 16px 0 0;
@@ -338,7 +340,7 @@ h1 {
   background: var(--paper);
   box-shadow:
     9px 9px 0 var(--pink),
-    10px 10px 0 var(--pink-deep);
+    10px 10px 0 var(--pink-shadow);
 }
 
 .tool-window::before {
@@ -588,7 +590,10 @@ textarea:focus {
   font-weight: 730;
 }
 
-.quick-times button:nth-child(2) { background: rgba(255, 216, 212, 0.42); }
+.quick-times button:nth-child(2) {
+  color: var(--pink-deep);
+  background: rgba(255, 216, 212, 0.42);
+}
 .quick-times button:nth-child(3) { background: rgba(197, 227, 232, 0.36); }
 
 .quick-times button:hover {
@@ -602,8 +607,21 @@ textarea:focus {
   background: var(--sage);
   box-shadow:
     inset 0 0 0 2px var(--paper),
-    0 3px 0 var(--pink-deep);
+    0 3px 0 var(--pink-shadow);
   transform: translateY(-2px);
+}
+
+.quick-times button:nth-child(2):hover,
+.quick-times button:nth-child(2)[aria-pressed="true"] {
+  border-color: var(--pink-deep);
+  color: var(--pink-deep);
+}
+
+.quick-times button:nth-child(2)[aria-pressed="true"] {
+  background: var(--pink);
+  box-shadow:
+    inset 0 0 0 2px var(--paper),
+    0 3px 0 var(--pink-shadow);
 }
 
 .quick-times button[aria-pressed="true"]:hover {
@@ -631,7 +649,7 @@ textarea:focus {
   border-color: var(--ink);
   color: var(--paper);
   background: var(--ink-soft);
-  box-shadow: 5px 5px 0 var(--pink), 6px 6px 0 var(--pink-deep);
+  box-shadow: 5px 5px 0 var(--pink), 6px 6px 0 var(--pink-shadow);
 }
 
 .button.primary:hover { background: var(--ink); }
@@ -995,6 +1013,7 @@ textarea:focus {
   .intro { grid-template-columns: 1fr; padding: 40px 5px 31px; }
   .intro-mark { display: none; }
   h1 { font-size: clamp(39px, 12vw, 53px); }
+  #hero-title > span { display: block; }
   .letter-form { padding: 28px 18px 31px; }
   .form-intro { display: block; padding-inline: 2px; }
   .privacy-note { margin-top: 12px; }
@@ -1025,7 +1044,7 @@ textarea:focus {
   .mode-tab { min-height: 56px; font-size: 17px; padding-inline: 10px; }
   .drop-zone { min-height: 210px; padding: 25px 16px; }
   .tool-window {
-    box-shadow: 6px 6px 0 var(--pink), 7px 7px 0 var(--pink-deep);
+    box-shadow: 6px 6px 0 var(--pink), 7px 7px 0 var(--pink-shadow);
   }
   .post-office::before { width: 74%; }
 }

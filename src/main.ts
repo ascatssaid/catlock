@@ -62,7 +62,7 @@ app.innerHTML = `
     <section class="intro" id="top" aria-labelledby="hero-title">
       <div>
         <p class="script-kicker">${content.heroKicker}</p>
-        <h1 id="hero-title">${content.heroTitle}</h1>
+        <h1 id="hero-title"><span>把一封信，</span><span>交给未来。</span></h1>
         <p>${content.heroSubtitle}</p>
       </div>
       <div class="intro-mark" aria-hidden="true">
