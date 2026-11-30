@@ -561,6 +561,14 @@ textarea:focus {
 
 .date-row > * {
   min-width: 0;
+  max-width: 100%;
+}
+
+#unlock-at {
+  display: block;
+  inline-size: 100%;
+  min-inline-size: 0;
+  max-inline-size: 100%;
 }
 
 .timezone-pill {
