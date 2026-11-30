@@ -2,7 +2,7 @@
 
 把一封信在浏览器里封存为 `.catlock` 文件，到约定时间后再由 drand 时间信标解锁。
 
-- GitHub Pages：<https://ascatssaid.github.io/catlock/>
+- 试玩：<https://ascatssaid.github.io/catlock/>
 - 当前功能：封存、下载、载入、倒计时和到期解锁
 - 隐私：正文只在浏览器本机加密；仓库不会保存任何人的信件内容
 
