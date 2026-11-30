@@ -177,6 +177,7 @@ summary:focus-visible,
   border: 1px solid rgba(146, 205, 215, 0.36);
   border-radius: 999px;
   background: rgba(255, 251, 242, 0.64);
+  white-space: nowrap;
 }
 
 .local-badge i,
@@ -553,15 +554,20 @@ textarea:focus {
 
 .date-row {
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: minmax(0, 1fr) minmax(140px, 190px);
   align-items: stretch;
   gap: 9px;
+}
+
+.date-row > * {
+  min-width: 0;
 }
 
 .timezone-pill {
   display: inline-flex;
   align-items: center;
-  max-width: 190px;
+  width: 100%;
+  max-width: none;
   padding: 0 13px;
   border: 1px solid var(--line);
   border-radius: 7px;
@@ -1041,7 +1047,7 @@ textarea:focus {
   .date-row,
   .result-actions,
   .meta-grid { grid-template-columns: 1fr; }
-  .timezone-pill { min-height: 39px; max-width: none; }
+  .timezone-pill { min-height: 51px; width: 100%; }
   .seal-result.visible { grid-template-columns: 1fr; }
   .result-stamp { width: 58px; height: 58px; }
   .countdown { gap: 5px; }
@@ -1052,13 +1058,13 @@ textarea:focus {
 
 @media (max-width: 420px) {
   .site-shell { width: min(100% - 16px, 820px); }
+  .topbar {
+    min-height: 52px;
+    padding-bottom: 14px;
+  }
   .local-badge {
-    width: 34px;
-    min-height: 32px;
-    overflow: hidden;
-    color: transparent;
-    padding: 0;
-    justify-content: center;
+    padding: 6px 9px;
+    font-size: 11px;
   }
   .mode-tabs { padding-inline: 6px; }
   .mode-tab { min-height: 56px; font-size: 17px; padding-inline: 10px; }
