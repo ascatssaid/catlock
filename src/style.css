@@ -136,7 +136,7 @@ summary:focus-visible,
   border: 1.5px solid var(--ink);
   border-radius: 50%;
   background: var(--pink);
-  box-shadow: 3px 3px 0 var(--vanilla), 4px 4px 0 rgba(92, 116, 128, 0.4);
+  box-shadow: 3px 3px 0 var(--pink), 4px 4px 0 var(--pink-deep);
   transform: rotate(-4deg);
 }
 
@@ -337,9 +337,8 @@ h1 {
   border-radius: 16px 9px 14px 10px;
   background: var(--paper);
   box-shadow:
-    var(--shadow),
     9px 9px 0 var(--pink),
-    10px 10px 0 rgba(92, 116, 128, 0.58);
+    10px 10px 0 var(--pink-deep);
 }
 
 .tool-window::before {
@@ -603,7 +602,7 @@ textarea:focus {
   background: var(--sage);
   box-shadow:
     inset 0 0 0 2px var(--paper),
-    0 3px 0 rgba(115, 157, 168, 0.3);
+    0 3px 0 var(--pink-deep);
   transform: translateY(-2px);
 }
 
@@ -632,7 +631,7 @@ textarea:focus {
   border-color: var(--ink);
   color: var(--paper);
   background: var(--ink-soft);
-  box-shadow: 5px 5px 0 var(--pink), 6px 6px 0 rgba(92, 116, 128, 0.6);
+  box-shadow: 5px 5px 0 var(--pink), 6px 6px 0 var(--pink-deep);
 }
 
 .button.primary:hover { background: var(--ink); }
@@ -771,7 +770,7 @@ textarea:focus {
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: 1.25;
-  filter: drop-shadow(3px 3px 0 rgba(215, 235, 239, 0.9));
+  filter: drop-shadow(3px 3px 0 var(--pink));
 }
 
 .drop-zone strong {
@@ -902,7 +901,7 @@ textarea:focus {
   background:
     linear-gradient(rgba(255, 250, 240, 0.92), rgba(255, 250, 240, 0.96)),
     repeating-linear-gradient(0deg, transparent 0 31px, rgba(120, 149, 161, 0.1) 31px 32px);
-  box-shadow: 7px 7px 0 var(--vanilla), 8px 8px 0 rgba(92, 116, 128, 0.38);
+  box-shadow: 7px 7px 0 var(--vanilla), 8px 8px 0 var(--sage-deep);
 }
 
 .revealed-letter::before,
@@ -1026,7 +1025,7 @@ textarea:focus {
   .mode-tab { min-height: 56px; font-size: 17px; padding-inline: 10px; }
   .drop-zone { min-height: 210px; padding: 25px 16px; }
   .tool-window {
-    box-shadow: 6px 6px 0 var(--pink), 7px 7px 0 rgba(92, 116, 128, 0.58);
+    box-shadow: 6px 6px 0 var(--pink), 7px 7px 0 var(--pink-deep);
   }
   .post-office::before { width: 74%; }
 }
